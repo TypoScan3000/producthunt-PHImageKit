@@ -142,8 +142,8 @@ class PHCache: NSObject {
     }
 
     /**
-     Clear expired and overexeeded max size file cache. If file cache is bigger than maxFileCache size,
-     oldest files will be removed while file chache is 50% of the max size.
+     Clear expired and exceeded max size file cache. If file cache is bigger than maxFileCache size,
+     oldest files will be removed while file cache is 50% of the max size.
      */
     func backgroundCleanExpiredDiskCache() {
         var backgroundTask: UIBackgroundTaskIdentifier = 0

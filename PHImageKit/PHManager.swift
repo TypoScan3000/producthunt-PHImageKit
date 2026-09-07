@@ -30,7 +30,7 @@ public typealias PHVoidCompletion = () -> Void
 public typealias PHProgressCompletion = (_ percent : CGFloat) -> Void
 public typealias PHManagerCompletion = (_ object: PHImageObject?) -> Void
 
-/// PHManager is responsible for downloading images, cancel ongoing reques and handle cache.
+/// PHManager is responsible for downloading images, cancel ongoing requests and handle cache.
 open class PHManager: NSObject {
 
     /// Shared Instance
@@ -57,7 +57,7 @@ open class PHManager: NSObject {
     }
 
      /**
-     Convinience method for downloading image from given url.
+     Convenience method for downloading image from given url.
 
      - parameter url:        Image URL
      - parameter completion: Completion closure it returns image
@@ -69,7 +69,7 @@ open class PHManager: NSObject {
     }
 
      /**
-     Convinience method for downloading image data from given url.
+     Convenience method for downloading image data from given url.
 
      - parameter url:       Image URL
      - parameter comletion: Completion closure returns raw image data
@@ -93,7 +93,7 @@ open class PHManager: NSObject {
     }
 
      /**
-     Purche memory and file cache.
+     Purge memory and file cache.
 
      - parameter fileCache:  If set to `true` file cache will be removed too.
      - parameter completion: Optional completion closure.
